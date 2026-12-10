@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "category": "wine",
+  "article_count": 68,
+  "source_count": 19,
+  "matched_count": 68,
+  "top_entities": [
+    {
+      "name": "topic",
+      "count": 93
+    },
+    {
+      "name": "region",
+      "count": 72
+    },
+    {
+      "name": "grape_variety",
+      "count": 23
+    },
+    {
+      "name": "winery",
+      "count": 21
+    },
+    {
+      "name": "climate_zone",
+      "count": 21
+    }
+  ],
+  "sources": {
+    "Wine21": 8,
+    "VinePair": 1,
+    "Gambero Rosso": 5,
+    "Decanter": 4,
+    "Jancis Robinson": 2,
+    "Federdoc": 6,
+    "Korean Wine Consumer Association": 5,
+    "Wine Dharma": 6,
+    "Wine Institute": 10,
+    "Wine Magazine South Africa": 1,
+    "Enolife": 2,
+    "Winetitles Australia": 2,
+    "Jamie Goode's Wine Blog": 2,
+    "Terre de Vins": 6,
+    "Wine Industry Advisor": 1,
+    "Drinkhacker": 1,
+    "Wine Enthusiast": 2,
+    "Vino Joy News": 3,
+    "Tim Atkin MW": 1
+  },
+  "generated_at": "2026-12-10T11:19:47.790939+00:00"
+}
